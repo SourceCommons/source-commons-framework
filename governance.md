@@ -122,6 +122,8 @@ Pull requests should be reviewed for:
 
 Maintainers may request changes, split large submissions, reject unsupported entries, or ask for additional evidence before merging.
 
-## Future Process
+## Public Use Case Contributions
 
-The public contribution process will be documented before broad source submissions open. It should include issue templates, pull request templates, validation checks, versioning rules, and review roles.
+New use cases can be submitted through the signed-in [website contribution form](https://scframework.org/contribute?recordType=use_case). The website saves the contribution directly to its live catalogue rather than opening a CSV pull request. Publication does not mean that a maintainer has reviewed or endorsed the record. The same evidence, quality, licence, neutrality and conflict-of-interest principles apply, and maintainers may reject or remove non-compliant entries.
+
+Use public issues and pull requests for improvements to framework schemas, documentation and governance. Discuss corrections to repository-maintained CSV records with maintainers before opening a record pull request. See the [contribution model](README.md#contribution-model) for the current website workflow.
