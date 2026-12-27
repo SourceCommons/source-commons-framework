@@ -2,7 +2,7 @@
 
 Source Commons Framework is an open, versioned framework for documenting data sources, data tools, source evaluations, reusable skills, and practical reuse cases.
 
-This repository is the home of the framework itself. It stores the canonical CSV schemas, the empty CSV files that future pull requests will update, and the written rules that explain how the standard is governed and maintained.
+This repository is the home of the framework itself. It stores the canonical CSV schemas, existing CSV records, and the written rules that explain how the standard is governed and maintained. The public website also stores live catalogue contributions.
 
 ## Purpose
 
@@ -36,7 +36,7 @@ framework graph. The operational export, schema, privacy boundary, and local
 verification command are documented in the **Public Graph Export (Parquet)**
 section of `documentation.md`.
 
-The CSV files are intentionally empty except for headers. Future pull requests can add proposed source records, tool records, evaluations, skills, and use cases.
+The CSV files contain the framework structure and records already maintained in GitHub. They are not an exhaustive copy of the live catalogue. The public use cases directory combines existing CSV records with records stored by the website, using the live record when both have the same identifier.
 
 ## Standards Alignment
 
@@ -53,6 +53,12 @@ Framework-specific fields extend these standards when practical reuse requires m
 
 ## Contribution Model
 
-This repository is the place where reviewed changes land. Future contributions should arrive through public pull requests that add or update CSV rows, improve documentation, or clarify governance.
+Use public issues and pull requests to propose changes to the standard, including its schemas, documentation and governance. For a new public use case, use the website rather than preparing a CSV pull request:
 
-Detailed contribution rules will be added before public source submissions open.
+1. Open the [Use cases directory](https://scframework.org/use-cases) and select **Add a use case** ([contribution form](https://scframework.org/contribute?recordType=use_case)).
+2. Sign in or create an account. If sign-in takes you to Spaces, return to the use cases directory and select **Add a use case** again.
+3. Complete the form and select **Publish**. Provide a title, sector and workflow summary, and document the relevant source identifiers, tools, join keys and strategy, results, licence constraints and limitations as applicable. Link reproducible evidence and disclose conflicts of interest according to the [review rules](governance.md).
+
+The current form saves the record in the website's live catalogue; it does not create a GitHub pull request for that record. Publication does not imply independent review or endorsement. Existing CSV records remain part of the catalogue. For a proposed correction to a repository-maintained CSV record, discuss the change with the maintainers through an issue before opening a record pull request.
+
+The website's [public graph export](https://scframework.org/open-data) is the route for downloading the normalized public catalogue graph.
